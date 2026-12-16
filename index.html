@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Vantage OS. A new perspective on computing. Coming soon.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vantage OS">
+    <meta property="og:description" content="A new perspective on computing.">
+    <meta property="og:url" content="https://vantage.adonaiafewerki.me/">
+    <title>Vantage OS</title>
+    <link rel="canonical" href="https://vantage.adonaiafewerki.me/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+      :root {
+        color-scheme: dark;
+        background: #000;
+        color: #fff;
+        font-family: system-ui, sans-serif;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+
+      main {
+        box-sizing: border-box;
+        display: grid;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 16px;
+        place-items: center;
+        text-align: center;
+      }
+
+      h1 {
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        font-size: clamp(1rem, min(11.8vw, 35dvh), 8.5rem);
+        font-weight: 500;
+        line-height: 1.05;
+        letter-spacing: -0.067em;
+        white-space: nowrap;
+      }
+
+      .suffix {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .suffix > span {
+        min-width: 0;
+        overflow: hidden;
+        text-indent: 0.22em;
+      }
+
+      .lines {
+        display: grid;
+        margin-block-start: clamp(1rem, 3.5vw, 2rem);
+        font-size: clamp(0.875rem, 2.8vw, 1.375rem);
+        font-weight: 400;
+        line-height: 1.5;
+      }
+
+      .lines p {
+        grid-area: 1 / 1;
+        align-self: center;
+        margin: 0;
+      }
+
+      .definition {
+        visibility: hidden;
+      }
+
+      .soon {
+        margin: clamp(1.125rem, 4vw, 2rem) 0 0;
+        color: #8b8b8b;
+        font-size: 0.625rem;
+        letter-spacing: 0.24em;
+        line-height: 1.5;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        h1 {
+          animation: appear 1150ms ease-out 200ms both;
+        }
+
+        .suffix {
+          animation: expand 1100ms cubic-bezier(0.65, 0, 0.24, 1) 4000ms both;
+        }
+
+        .suffix > span {
+          animation: appear 850ms ease-in-out 4120ms both;
+        }
+
+        .definition {
+          animation: define 3980ms ease-in-out 900ms both;
+        }
+
+        .tagline {
+          animation: appear 950ms ease-in-out 4530ms both;
+        }
+
+        .soon {
+          animation: appear 950ms ease-out 5500ms both;
+        }
+      }
+
+      @keyframes appear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+
+      @keyframes expand {
+        from { grid-template-columns: 0fr; }
+        to { grid-template-columns: 1fr; }
+      }
+
+      @keyframes define {
+        0% { opacity: 0; visibility: visible; }
+        27%, 78% { opacity: 1; visibility: visible; }
+        100% { opacity: 0; visibility: hidden; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div>
+        <h1 aria-label="Vantage OS">Vantage<span class="suffix" aria-hidden="true"><span>OS</span></span></h1>
+        <div class="lines">
+          <p class="definition" aria-hidden="true">A position affording a superior view.</p>
+          <p class="tagline">A new perspective on computing.</p>
+        </div>
+        <p class="soon">Coming soon.</p>
+      </div>
+    </main>
+  </body>
+</html>
