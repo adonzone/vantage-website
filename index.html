@@ -43,7 +43,7 @@
         font-size: clamp(1rem, min(11.8vw, 35dvh), 8.5rem);
         font-weight: 500;
         line-height: 1.05;
-        letter-spacing: -0.067em;
+        letter-spacing: -0.05em;
         white-space: nowrap;
       }
 
@@ -56,6 +56,12 @@
         min-width: 0;
         overflow: hidden;
         text-indent: 0.22em;
+      }
+
+      .suffix > span::after {
+        display: inline-block;
+        width: 0.07em;
+        content: "";
       }
 
       .lines {
